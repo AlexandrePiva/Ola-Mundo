@@ -1,5 +1,5 @@
 # Olá, Mundo!
-Primeiro repositório do curso de Git e gitHub
+Primeiro repositório do curso de Git e GitHub do Cursoemvideo
 
 Repositório criado
 
